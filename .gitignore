@@ -1,0 +1,4 @@
+# Grabaciones y configuración personal
+*.wav
+config.json
+__pycache__/
